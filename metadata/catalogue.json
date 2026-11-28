@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-latomus1617",
+  "source_url": "https://www.metmuseum.org/art/collection/search/352982",
+  "object": {
+    "code": "latomus1617",
+    "title": "Schon newes Modelbuch von sechshundert aussewehlten kunstlichen so wol Italianischen, Frantzosischen, Niderlandischen, Englandischen als Teutschen Modeln allen Syedenstichern, Nahterin und solcher Arbeit gefliessenen...Getruckt in Franckfurt am Mayn",
+    "author": "",
+    "publisher": "Sigismund Latomus",
+    "place": "Frankfurt am Main",
+    "year": 1617,
+    "first_edition": 1607,
+    "holder": "The Metropolitan Museum of Art",
+    "accession": "53.600.8",
+    "record_url": "https://www.metmuseum.org/art/collection/search/352982",
+    "rights": "Public-domain designs. Met Open Access source images (CC0).",
+    "kind": "printed pattern book (woodcut)",
+    "status": "First pass · 26 draft grids",
+    "work_group": "latomus-600",
+    "notes": "Lotz 46d. The Met holds 18 surviving leaves of an edition originally having 34."
+  },
+  "overview": {
+    "archive_page_count": 21,
+    "eligible_design_pages": 18,
+    "archive_date_as_listed": "1617"
+  },
+  "references": [],
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "linked_records": [
+    {
+      "url": "https://archive.org/details/Latomus1617Schon600MET",
+      "role": "exact source scan"
+    }
+  ]
+}

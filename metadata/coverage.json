@@ -1,0 +1,795 @@
+{
+  "toolkit_revision": "b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720",
+  "archive_item": "Latomus1617Schon600MET",
+  "pages": [
+    {
+      "page": "n0",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Latomus1617Schon600MET/page/n0/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1903,
+        1350
+      ],
+      "candidates": [
+        {
+          "name": "n0_b1",
+          "box": [
+            0,
+            0,
+            1903,
+            1350
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 143,
+          "cols": 209,
+          "pitch_x": 8.48,
+          "pitch_y": 8.48,
+          "threshold": 0.329,
+          "uncertain": 234,
+          "fill": 0.03
+        }
+      ],
+      "status": "candidate",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n1",
+      "scan_page_type": "Title",
+      "source": "https://archive.org/details/Latomus1617Schon600MET/page/n1/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2051,
+        1350
+      ],
+      "candidates": [
+        {
+          "name": "n1_b1",
+          "box": [
+            332,
+            170,
+            1852,
+            1160
+          ],
+          "angle": -0.20000000000000817,
+          "rows": 58,
+          "cols": 89,
+          "pitch_x": 16.82,
+          "pitch_y": 16.82,
+          "threshold": 0.384,
+          "uncertain": 1793,
+          "fill": 0.595,
+          "grid_id": "latomus1617_1_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n2",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Latomus1617Schon600MET/page/n2/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2051,
+        1350
+      ],
+      "candidates": [
+        {
+          "name": "n2_b1",
+          "box": [
+            342,
+            188,
+            1826,
+            1141
+          ],
+          "angle": 0.1999999999999904,
+          "rows": 57,
+          "cols": 90,
+          "pitch_x": 16.66,
+          "pitch_y": 16.66,
+          "threshold": 0.42,
+          "uncertain": 2311,
+          "fill": 0.565,
+          "grid_id": "latomus1617_2_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n3",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Latomus1617Schon600MET/page/n3/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        4111,
+        2700
+      ],
+      "status": "no grid recovered on first pass",
+      "error": "Command '['python', '/workspace/sjonabok/books/woodcut.py', '/tmp/sjonabok-editions/latomus1617/n3.jpg', '/tmp/sjonabok-editions/latomus1617/drafts']' timed out after 22 seconds",
+      "selection": "design page"
+    },
+    {
+      "page": "n4",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Latomus1617Schon600MET/page/n4/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2063,
+        1350
+      ],
+      "candidates": [
+        {
+          "name": "n4_b1",
+          "box": [
+            344,
+            190,
+            1820,
+            1145
+          ],
+          "angle": -0.20000000000000817,
+          "rows": 48,
+          "cols": 106,
+          "pitch_x": 13.64,
+          "pitch_y": 13.64,
+          "threshold": 0.396,
+          "uncertain": 1129,
+          "fill": 0.668,
+          "grid_id": "latomus1617_4_p1"
+        },
+        {
+          "name": "n4_b2",
+          "box": [
+            344,
+            190,
+            1820,
+            1145
+          ],
+          "angle": -0.20000000000000817,
+          "rows": 21,
+          "cols": 106,
+          "pitch_x": 13.64,
+          "pitch_y": 13.64,
+          "threshold": 0.396,
+          "uncertain": 761,
+          "fill": 0.604,
+          "grid_id": "latomus1617_4_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n5",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Latomus1617Schon600MET/page/n5/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2048,
+        1350
+      ],
+      "candidates": [
+        {
+          "name": "n5_b1",
+          "box": [
+            327,
+            198,
+            1807,
+            1155
+          ],
+          "angle": 0.3499999999999899,
+          "rows": 51,
+          "cols": 86,
+          "pitch_x": 17.28,
+          "pitch_y": 17.28,
+          "threshold": 0.427,
+          "uncertain": 1553,
+          "fill": 0.617,
+          "grid_id": "latomus1617_5_p1"
+        },
+        {
+          "name": "n5_b2",
+          "box": [
+            327,
+            198,
+            1807,
+            1155
+          ],
+          "angle": 0.3499999999999899,
+          "rows": 4,
+          "cols": 86,
+          "pitch_x": 17.28,
+          "pitch_y": 17.28,
+          "threshold": 0.427,
+          "uncertain": 71,
+          "fill": 0.631,
+          "grid_id": "latomus1617_5_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n6",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Latomus1617Schon600MET/page/n6/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        4117,
+        2700
+      ],
+      "candidates": [
+        {
+          "name": "n6_b1",
+          "box": [
+            665,
+            391,
+            3622,
+            2301
+          ],
+          "angle": 0.4499999999999895,
+          "rows": 102,
+          "cols": 166,
+          "pitch_x": 17.62,
+          "pitch_y": 17.62,
+          "threshold": 0.447,
+          "uncertain": 3344,
+          "fill": 0.654,
+          "grid_id": "latomus1617_6_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n7",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Latomus1617Schon600MET/page/n7/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2051,
+        1350
+      ],
+      "candidates": [
+        {
+          "name": "n7_b1",
+          "box": [
+            353,
+            208,
+            1818,
+            1130
+          ],
+          "angle": 0.09999999999999076,
+          "rows": 51,
+          "cols": 80,
+          "pitch_x": 18.06,
+          "pitch_y": 18.06,
+          "threshold": 0.388,
+          "uncertain": 1722,
+          "fill": 0.576,
+          "grid_id": "latomus1617_7_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n8",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Latomus1617Schon600MET/page/n8/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2057,
+        1350
+      ],
+      "candidates": [
+        {
+          "name": "n8_b1",
+          "box": [
+            344,
+            205,
+            1812,
+            1130
+          ],
+          "angle": 0.1999999999999904,
+          "rows": 46,
+          "cols": 78,
+          "pitch_x": 18.67,
+          "pitch_y": 18.67,
+          "threshold": 0.361,
+          "uncertain": 1403,
+          "fill": 0.575,
+          "grid_id": "latomus1617_8_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n9",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Latomus1617Schon600MET/page/n9/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2047,
+        1350
+      ],
+      "candidates": [
+        {
+          "name": "n9_b1",
+          "box": [
+            356,
+            195,
+            1824,
+            1146
+          ],
+          "angle": 0.14999999999999059,
+          "rows": 28,
+          "cols": 63,
+          "pitch_x": 22.53,
+          "pitch_y": 22.53,
+          "threshold": 0.408,
+          "uncertain": 547,
+          "fill": 0.634,
+          "grid_id": "latomus1617_9_p1"
+        },
+        {
+          "name": "n9_b2",
+          "box": [
+            356,
+            195,
+            1824,
+            1146
+          ],
+          "angle": 0.14999999999999059,
+          "rows": 12,
+          "cols": 63,
+          "pitch_x": 22.53,
+          "pitch_y": 22.53,
+          "threshold": 0.408,
+          "uncertain": 324,
+          "fill": 0.557,
+          "grid_id": "latomus1617_9_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n10",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Latomus1617Schon600MET/page/n10/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2044,
+        1350
+      ],
+      "candidates": [
+        {
+          "name": "n10_b1",
+          "box": [
+            352,
+            189,
+            1831,
+            1129
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 28,
+          "cols": 142,
+          "pitch_x": 10.43,
+          "pitch_y": 10.43,
+          "threshold": 0.431,
+          "uncertain": 813,
+          "fill": 0.653,
+          "grid_id": "latomus1617_10_p1"
+        },
+        {
+          "name": "n10_b2",
+          "box": [
+            352,
+            189,
+            1831,
+            1129
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 27,
+          "cols": 140,
+          "pitch_x": 10.43,
+          "pitch_y": 10.43,
+          "threshold": 0.431,
+          "uncertain": 884,
+          "fill": 0.615,
+          "grid_id": "latomus1617_10_p2"
+        },
+        {
+          "name": "n10_b3",
+          "box": [
+            352,
+            189,
+            1831,
+            1129
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 27,
+          "cols": 142,
+          "pitch_x": 10.43,
+          "pitch_y": 10.43,
+          "threshold": 0.431,
+          "uncertain": 907,
+          "fill": 0.661,
+          "grid_id": "latomus1617_10_p3"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n11",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Latomus1617Schon600MET/page/n11/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2039,
+        1350
+      ],
+      "candidates": [
+        {
+          "name": "n11_b1",
+          "box": [
+            377,
+            215,
+            1799,
+            1132
+          ],
+          "angle": -0.8500000000000059,
+          "rows": 84,
+          "cols": 130,
+          "pitch_x": 10.96,
+          "pitch_y": 10.96,
+          "threshold": 0.455,
+          "uncertain": 2116,
+          "fill": 0.614,
+          "grid_id": "latomus1617_11_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n12",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Latomus1617Schon600MET/page/n12/mode/1up",
+      "request_scale": 1,
+      "status": "no grid recovered on first pass",
+      "error": "HTTP Error 404: Not Found",
+      "selection": "design page"
+    },
+    {
+      "page": "n13",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Latomus1617Schon600MET/page/n13/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2039,
+        1350
+      ],
+      "candidates": [
+        {
+          "name": "n13_b1",
+          "box": [
+            388,
+            224,
+            1814,
+            1153
+          ],
+          "angle": 0.29999999999999005,
+          "rows": 62,
+          "cols": 94,
+          "pitch_x": 15.03,
+          "pitch_y": 15.03,
+          "threshold": 0.451,
+          "uncertain": 1531,
+          "fill": 0.616,
+          "grid_id": "latomus1617_13_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n14",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Latomus1617Schon600MET/page/n14/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2038,
+        1350
+      ],
+      "candidates": [
+        {
+          "name": "n14_b1",
+          "box": [
+            362,
+            225,
+            1800,
+            1145
+          ],
+          "angle": 0.29999999999999005,
+          "rows": 14,
+          "cols": 96,
+          "pitch_x": 14.89,
+          "pitch_y": 14.89,
+          "threshold": 0.518,
+          "uncertain": 299,
+          "fill": 0.615,
+          "grid_id": "latomus1617_14_p1"
+        },
+        {
+          "name": "n14_b2",
+          "box": [
+            362,
+            225,
+            1800,
+            1145
+          ],
+          "angle": 0.29999999999999005,
+          "rows": 14,
+          "cols": 97,
+          "pitch_x": 14.89,
+          "pitch_y": 14.89,
+          "threshold": 0.518,
+          "uncertain": 274,
+          "fill": 0.616,
+          "grid_id": "latomus1617_14_p2"
+        },
+        {
+          "name": "n14_b3",
+          "box": [
+            362,
+            225,
+            1800,
+            1145
+          ],
+          "angle": 0.29999999999999005,
+          "rows": 21,
+          "cols": 97,
+          "pitch_x": 14.89,
+          "pitch_y": 14.89,
+          "threshold": 0.518,
+          "uncertain": 479,
+          "fill": 0.545,
+          "grid_id": "latomus1617_14_p3"
+        },
+        {
+          "name": "n14_b4",
+          "box": [
+            362,
+            225,
+            1800,
+            1145
+          ],
+          "angle": 0.29999999999999005,
+          "rows": 6,
+          "cols": 97,
+          "pitch_x": 14.89,
+          "pitch_y": 14.89,
+          "threshold": 0.518,
+          "uncertain": 119,
+          "fill": 0.677,
+          "grid_id": "latomus1617_14_p4"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n15",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Latomus1617Schon600MET/page/n15/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2039,
+        1350
+      ],
+      "candidates": [
+        {
+          "name": "n15_b1",
+          "box": [
+            358,
+            220,
+            1780,
+            1141
+          ],
+          "angle": -0.20000000000000817,
+          "rows": 37,
+          "cols": 99,
+          "pitch_x": 14.42,
+          "pitch_y": 14.42,
+          "threshold": 0.451,
+          "uncertain": 818,
+          "fill": 0.597,
+          "grid_id": "latomus1617_15_p1"
+        },
+        {
+          "name": "n15_b2",
+          "box": [
+            358,
+            220,
+            1780,
+            1141
+          ],
+          "angle": -0.20000000000000817,
+          "rows": 26,
+          "cols": 99,
+          "pitch_x": 14.42,
+          "pitch_y": 14.42,
+          "threshold": 0.451,
+          "uncertain": 694,
+          "fill": 0.575,
+          "grid_id": "latomus1617_15_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n16",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Latomus1617Schon600MET/page/n16/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2038,
+        1350
+      ],
+      "candidates": [
+        {
+          "name": "n16_b1",
+          "box": [
+            365,
+            230,
+            1797,
+            1137
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 57,
+          "cols": 90,
+          "pitch_x": 15.99,
+          "pitch_y": 15.99,
+          "threshold": 0.427,
+          "uncertain": 1489,
+          "fill": 0.609,
+          "grid_id": "latomus1617_16_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n17",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Latomus1617Schon600MET/page/n17/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2028,
+        1350
+      ],
+      "candidates": [
+        {
+          "name": "n17_b1",
+          "box": [
+            356,
+            223,
+            1782,
+            1147
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 48,
+          "cols": 78,
+          "pitch_x": 18.43,
+          "pitch_y": 18.43,
+          "threshold": 0.427,
+          "uncertain": 1067,
+          "fill": 0.565,
+          "grid_id": "latomus1617_17_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n18",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Latomus1617Schon600MET/page/n18/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2029,
+        1350
+      ],
+      "candidates": [
+        {
+          "name": "n18_b1",
+          "box": [
+            369,
+            231,
+            1798,
+            1141
+          ],
+          "angle": 0.29999999999999005,
+          "rows": 24,
+          "cols": 96,
+          "pitch_x": 14.83,
+          "pitch_y": 14.83,
+          "threshold": 0.435,
+          "uncertain": 549,
+          "fill": 0.688,
+          "grid_id": "latomus1617_18_p1"
+        },
+        {
+          "name": "n18_b2",
+          "box": [
+            369,
+            231,
+            1798,
+            1141
+          ],
+          "angle": 0.29999999999999005,
+          "rows": 31,
+          "cols": 94,
+          "pitch_x": 14.83,
+          "pitch_y": 14.83,
+          "threshold": 0.435,
+          "uncertain": 581,
+          "fill": 0.591,
+          "grid_id": "latomus1617_18_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n19",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Latomus1617Schon600MET/page/n19/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1917,
+        1350
+      ],
+      "candidates": [
+        {
+          "name": "n19_b1",
+          "box": [
+            0,
+            0,
+            1917,
+            1350
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 168,
+          "cols": 246,
+          "pitch_x": 7.23,
+          "pitch_y": 7.23,
+          "threshold": 0.341,
+          "uncertain": 122,
+          "fill": 0.008
+        }
+      ],
+      "status": "candidate",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n20",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Latomus1617Schon600MET/page/n20/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1651,
+        1275
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    }
+  ]
+}

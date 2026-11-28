@@ -1,0 +1,27 @@
+name,book,plate,image,layout,rows,cols,uncertain,status
+latomus1617_1_p1,latomus1617,n1,n1,woodcut,58,89,1793,draft counted-grid candidate
+latomus1617_2_p1,latomus1617,n2,n2,woodcut,57,90,2311,draft counted-grid candidate
+latomus1617_4_p1,latomus1617,n4,n4,woodcut,48,106,1129,draft counted-grid candidate
+latomus1617_4_p2,latomus1617,n4,n4,woodcut,21,106,761,draft counted-grid candidate
+latomus1617_5_p1,latomus1617,n5,n5,woodcut,51,86,1553,draft counted-grid candidate
+latomus1617_5_p2,latomus1617,n5,n5,woodcut,4,86,71,draft counted-grid candidate
+latomus1617_6_p1,latomus1617,n6,n6,woodcut,102,166,3344,draft counted-grid candidate
+latomus1617_7_p1,latomus1617,n7,n7,woodcut,51,80,1722,draft counted-grid candidate
+latomus1617_8_p1,latomus1617,n8,n8,woodcut,46,78,1403,draft counted-grid candidate
+latomus1617_9_p1,latomus1617,n9,n9,woodcut,28,63,547,draft counted-grid candidate
+latomus1617_9_p2,latomus1617,n9,n9,woodcut,12,63,324,draft counted-grid candidate
+latomus1617_10_p1,latomus1617,n10,n10,woodcut,28,142,813,draft counted-grid candidate
+latomus1617_10_p2,latomus1617,n10,n10,woodcut,27,140,884,draft counted-grid candidate
+latomus1617_10_p3,latomus1617,n10,n10,woodcut,27,142,907,draft counted-grid candidate
+latomus1617_11_p1,latomus1617,n11,n11,woodcut,84,130,2116,draft counted-grid candidate
+latomus1617_13_p1,latomus1617,n13,n13,woodcut,62,94,1531,draft counted-grid candidate
+latomus1617_14_p1,latomus1617,n14,n14,woodcut,14,96,299,draft counted-grid candidate
+latomus1617_14_p2,latomus1617,n14,n14,woodcut,14,97,274,draft counted-grid candidate
+latomus1617_14_p3,latomus1617,n14,n14,woodcut,21,97,479,draft counted-grid candidate
+latomus1617_14_p4,latomus1617,n14,n14,woodcut,6,97,119,draft counted-grid candidate
+latomus1617_15_p1,latomus1617,n15,n15,woodcut,37,99,818,draft counted-grid candidate
+latomus1617_15_p2,latomus1617,n15,n15,woodcut,26,99,694,draft counted-grid candidate
+latomus1617_16_p1,latomus1617,n16,n16,woodcut,57,90,1489,draft counted-grid candidate
+latomus1617_17_p1,latomus1617,n17,n17,woodcut,48,78,1067,draft counted-grid candidate
+latomus1617_18_p1,latomus1617,n18,n18,woodcut,24,96,549,draft counted-grid candidate
+latomus1617_18_p2,latomus1617,n18,n18,woodcut,31,94,581,draft counted-grid candidate
