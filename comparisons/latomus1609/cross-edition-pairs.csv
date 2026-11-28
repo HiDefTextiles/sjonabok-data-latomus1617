@@ -1,0 +1,6 @@
+edition_year_a,edition_year_b,chart_a,chart_b,row_a,col_a,row_b,col_b,cells_a,cells_b,iou,polarity_a,polarity_b
+1609,1617,latomus1609_23_p1,latomus1617_18_p2,28,1,3,83,16,13,0.812,inverted,inverted
+1609,1617,latomus1609_21_p1,latomus1617_15_p2,23,44,18,81,12,12,0.846,inverted,as-read
+1609,1617,latomus1609_34_p1,latomus1617_7_p1,36,45,42,30,12,12,0.846,inverted,inverted
+1609,1617,latomus1609_25_p1,latomus1617_6_p1,34,62,39,94,11,11,0.833,as-read,inverted
+1609,1617,latomus1609_34_p1,latomus1617_4_p1,36,45,41,37,12,10,0.833,inverted,inverted
