@@ -1,6 +1,6 @@
 # Schon newes Modelbuch von sechshundert aussewehlten kunstlichen so wol Italianischen, Frantzosischen, Niderlandischen, Englandischen als Teutschen Modeln allen Syedenstichern, Nahterin und solcher Arbeit gefliessenen...Getruckt in Franckfurt am Mayn (1617)
 
-The [draft TXT gallery](https://sjonabok.github.io/sjonabok-data-latomus1617/) contains 26 draft grids from 16 pages. The first-pass report covers all 21 scan pages. Candidate grid fit and motif boundaries still need review.
+The [draft TXT gallery](https://sjonabok.github.io/data-latomus1617/) contains 26 draft grids from 16 pages. The first-pass report covers all 21 scan pages. Candidate grid fit and motif boundaries still need review.
 
 Lotz 46d. The Met holds 18 surviving leaves of an edition originally having 34.
 

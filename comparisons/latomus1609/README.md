@@ -6,4 +6,4 @@ These are automatic candidate shape matches. A repeated small component alone ca
 
 The comparison yielded five small candidate pairs and no exact overlaps. The largest pairs cover 16 and 13 filled cells. They are insufficient to establish a shared plate.
 
-Input snapshots: [latomus1609](https://github.com/sjonabok/sjonabok-data-latomus1609/tree/b7068369bf7029371fd1d3ed86caccf2ab5edad5) and [latomus1617](https://github.com/sjonabok/sjonabok-data-latomus1617/tree/bd935927e544a3dafd739a6c8fa031de1a02bd8c).
+Input snapshots: [latomus1609](https://github.com/sjonabok/data-latomus1609/tree/b7068369bf7029371fd1d3ed86caccf2ab5edad5) and [latomus1617](https://github.com/sjonabok/data-latomus1617/tree/bd935927e544a3dafd739a6c8fa031de1a02bd8c).
